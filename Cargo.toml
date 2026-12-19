@@ -6,7 +6,7 @@ license = "MIT"
 publish = false
 
 [dependencies]
-tracing = { version = "=0.1.44", default-features = false, features = ["std"] }
+tracing = { version = "=0.1.45", default-features = false, features = ["std"] }
 tracing-subscriber = { version = "=0.3.23", default-features = false, features = ["fmt"] }
 
 [dev-dependencies]
